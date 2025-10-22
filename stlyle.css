@@ -1,0 +1,131 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 20px;
+  min-height: 100vh;
+}
+
+body > * {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+h1 {
+  color: #ffffff;
+  text-align: center;
+  font-size: 2.5em;
+  margin-bottom: 30px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+  letter-spacing: 1px;
+}
+
+h2 {
+  color: #ffffff;
+  font-size: 1.8em;
+  margin: 40px 0 20px 0;
+  padding-bottom: 10px;
+  border-bottom: 3px solid rgba(255, 255, 255, 0.3);
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+table.dataframe {
+  width: 100%;
+  background-color: white;
+  border-collapse: collapse;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  margin-bottom: 30px;
+}
+
+table.dataframe thead {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+table.dataframe thead th {
+  color: white;
+  padding: 18px 15px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 1.1em;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border: none;
+}
+
+table.dataframe tbody td,
+table.dataframe tbody th {
+  padding: 15px;
+  border-bottom: 1px solid #e0e0e0;
+  color: #333;
+  font-size: 1em;
+}
+
+table.dataframe tbody th {
+  background-color: #f8f9fa;
+  font-weight: 600;
+  text-align: left;
+  color: #555;
+  text-transform: capitalize;
+}
+
+table.dataframe tbody tr:nth-child(even) {
+  background-color: #f8f9fa;
+}
+
+table.dataframe tbody tr:hover {
+  background-color: #e8eaf6;
+  transition: background-color 0.3s ease;
+}
+
+table.dataframe tbody tr:last-child td,
+table.dataframe tbody tr:last-child th {
+  border-bottom: none;
+}
+
+table.dataframe tbody td:nth-child(2),
+table.dataframe tbody td:nth-child(3) {
+  text-align: right;
+  font-weight: 500;
+}
+
+table.dataframe tbody td::after {
+  content: '';
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 20px auto;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  background-color: white;
+  padding: 20px;
+}
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2em;
+  }
+  
+  h2 {
+    font-size: 1.5em;
+  }
+  
+  table.dataframe {
+    font-size: 0.9em;
+  }
+  
+  table.dataframe thead th,
+  table.dataframe tbody td,
+  table.dataframe tbody th {
+    padding: 10px 8px;
+  }
+}
